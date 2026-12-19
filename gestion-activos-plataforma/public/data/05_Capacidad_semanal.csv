@@ -1,0 +1,16 @@
+﻿Fecha,Especialidad,Max_tecnicos_simultaneos,Turno_desde,Turno_hasta,Capacidad_neta_HH,Clave
+2026-01-05T00:00:00,Mecánica,2,08:00:00,16:00:00,12,46027|Mecánica
+2026-01-05T00:00:00,Eléctrica,1,08:00:00,16:00:00,6,46027|Eléctrica
+2026-01-05T00:00:00,Instrumentación,1,08:00:00,16:00:00,6,46027|Instrumentación
+2026-01-06T00:00:00,Mecánica,2,08:00:00,16:00:00,12,46028|Mecánica
+2026-01-06T00:00:00,Eléctrica,1,08:00:00,16:00:00,6,46028|Eléctrica
+2026-01-06T00:00:00,Instrumentación,1,08:00:00,16:00:00,6,46028|Instrumentación
+2026-01-07T00:00:00,Mecánica,2,08:00:00,16:00:00,12,46029|Mecánica
+2026-01-07T00:00:00,Eléctrica,1,08:00:00,16:00:00,6,46029|Eléctrica
+2026-01-07T00:00:00,Instrumentación,1,08:00:00,16:00:00,6,46029|Instrumentación
+2026-01-08T00:00:00,Mecánica,2,08:00:00,16:00:00,12,46030|Mecánica
+2026-01-08T00:00:00,Eléctrica,1,08:00:00,16:00:00,6,46030|Eléctrica
+2026-01-08T00:00:00,Instrumentación,1,08:00:00,16:00:00,6,46030|Instrumentación
+2026-01-09T00:00:00,Mecánica,2,08:00:00,16:00:00,12,46031|Mecánica
+2026-01-09T00:00:00,Eléctrica,1,08:00:00,16:00:00,6,46031|Eléctrica
+2026-01-09T00:00:00,Instrumentación,1,08:00:00,16:00:00,6,46031|Instrumentación
